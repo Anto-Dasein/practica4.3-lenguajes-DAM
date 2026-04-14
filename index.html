@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Práctica 4.3 Lenguajes. Primera Opción </title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="logica.js" defer></script>
+</head>
+
+<body>
+    <form id="formulario" onsubmit="validar(event)"> <!-- Utilizo event para evitar el comportamiento del formulario, ya que al enviarlo se recargaría la página pero no hay servidor-->
+        <fieldset>
+
+            <legend>Pedido</legend><br>
+
+            <select id="producto" onchange="cambiarImagen()"> 
+                <option value="">Elija producto</option>
+                <option value="ordenador">Ordenador</option>
+                <option value="portatil">Portátil</option>
+                <option value="tablet">Tablet</option>
+            </select>
+
+            <img id="imagen-pedido" src="">
+
+            <label>Usuario:</label>
+
+            <input type="text" id="input-usuario">
+
+            <label>
+                <input type="checkbox" id="checkbox">
+                He leídos las condiciones
+            </label>
+            <button type="submit">Enviar</button>
+            
+
+        </fieldset>
+    </form>
+
+    <h3 id="mensaje-errorh"></h3>
+
+
+</body>
+
+</html>
